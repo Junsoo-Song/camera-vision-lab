@@ -1,0 +1,9 @@
+{
+  "cam": "auto",
+  "low": 60,
+  "high": 115,
+  "stable_frames": 15,
+  "hand_stable_frames": 10,
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": ""
+}
