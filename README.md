@@ -102,12 +102,21 @@ python face_measure.py --combine    # face_results 폴더의 저장 결과를 �
 
 | 항목 | 기준 | 출처 |
 |---|---|---|
-| 눈꼬리 각도 | 한국인 평균 약 8.4° (표준편차 약 3.5°) | Lee JY, Choung HW, Choung PH. *J Korean Assoc Oral Maxillofac Surg* 2020;46(6):379-384 |
-| 눈 사이 / 눈 길이 | 내안각간 거리 약 35~40mm, 검열 길이 약 25~31mm | 김덕훈 외, 한국안광학회지 1998;3(1), 1999;4(1) / 김덕훈 외, Journal of Korean Clinical Health Science 2014;2(1) |
-| 관상 개념 (삼정·오악·오관·12궁·오형) | 통설 | 한국민족문화대백과사전 '관상' 항목 등 공개 자료 |
-| 재물운 종합 조건 | 코·콧볼·눈썹·턱 조건 | 『내 관상은 내가 본다』의 재물 금전운 설명을 참고해 요약 (원문 미수록) |
+| 눈꼬리 각도 | 한국인 평균 약 8.4° (표준편차 약 3.5°) | [1] |
+| 눈 사이 / 눈 길이 | 내안각간 거리 약 35~40mm, 검열 길이 약 25~31mm (연구마다 차이 있음) | [2] [3] [4] |
+| 관상 개념 (삼정·오악·오관·12궁·오형) | 통설 | [5] 등 공개 자료 |
+| 재물운 종합 조건 | 코·콧볼·눈썹·턱 조건 | [6]의 재물 금전운 설명을 참고해 요약 (원문 미수록) |
 
 그 밖의 기준값은 추정값입니다 (`·미보정` 표시).
+
+### 참고문헌
+
+1. Lee JY, Choung HW, Choung PH. Diagnostic analysis of vertical orbital dystopia and canthal tilt for surgical correction. *J Korean Assoc Oral Maxillofac Surg*. 2020;46(6):379-384. doi:10.5125/jkaoms.2020.46.6.379
+2. 김덕훈, 문정학. 한국인 청소년의 외안부 구조에 대한 연구. *한국안광학회지*. 1998;3(1):243-247.
+3. 김덕훈. 한국인 성인 여성의 외안부 형태. *한국안광학회지*. 1999;4(1):83-88.
+4. Kim DH, Waidyarathna K. Correlation between Palpebral Fissure and Exophthalmos in Korean Adult Women Population. *Journal of Korean Clinical Health Science*. 2014;2(1):17-23. doi:10.15205/kschs.2014.2.1.17
+5. 한국민족문화대백과사전, '관상' 항목. 한국학중앙연구원.
+6. 퀴니(역학자·관상테이너). 『내 관상은 내가 본다』. 소울소사이어티.
 
 ## 5. 사용 기술
 
